@@ -1,0 +1,31 @@
+# ninja log v6
+5	570	7948580499873776	untitled_autogen/timestamp	7fc62b1eae0da91c
+5	570	7948580499873776	untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+5	570	7948580499873776	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/timestamp	7fc62b1eae0da91c
+5	570	7948580499873776	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+574	2145	7948580500631975	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.obj	574b26fa512d1188
+579	2203	7948580500676813	CMakeFiles/untitled.dir/mainwindow.cpp.obj	613ab108699f9543
+582	2240	7948580500706873	CMakeFiles/untitled.dir/Player.cpp.obj	3b841b6cf3c7578f
+576	2447	7948580500651966	CMakeFiles/untitled.dir/main.cpp.obj	79afd59e3a602dc0
+2447	2623	7948580519353571	untitled.exe	cef470030aa7836b
+8	177	7948584661376055	untitled_autogen/timestamp	7fc62b1eae0da91c
+8	177	7948584661376055	untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+8	177	7948584661376055	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/timestamp	7fc62b1eae0da91c
+8	177	7948584661376055	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+178	1569	7948584663075102	CMakeFiles/untitled.dir/mainwindow.cpp.obj	613ab108699f9543
+181	1584	7948584663105109	CMakeFiles/untitled.dir/Player.cpp.obj	3b841b6cf3c7578f
+1584	1748	7948584677137481	untitled.exe	cef470030aa7836b
+9	171	7948585091454743	untitled_autogen/timestamp	7fc62b1eae0da91c
+9	171	7948585091454743	untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+9	171	7948585091454743	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/timestamp	7fc62b1eae0da91c
+9	171	7948585091454743	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+172	1704	7948585093077161	CMakeFiles/untitled.dir/mainwindow.cpp.obj	613ab108699f9543
+175	1730	7948585093116969	CMakeFiles/untitled.dir/Player.cpp.obj	3b841b6cf3c7578f
+1730	1894	7948585108666101	untitled.exe	cef470030aa7836b
+9	181	7948589582616208	untitled_autogen/timestamp	7fc62b1eae0da91c
+9	181	7948589582616208	untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+9	181	7948589582616208	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/timestamp	7fc62b1eae0da91c
+9	181	7948589582616208	C:/Users/Youssef Sameh/Documents/untitled/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/untitled_autogen/mocs_compilation.cpp	7fc62b1eae0da91c
+181	1667	7948589584337326	CMakeFiles/untitled.dir/mainwindow.cpp.obj	613ab108699f9543
+184	1683	7948589584367212	CMakeFiles/untitled.dir/Player.cpp.obj	3b841b6cf3c7578f
+1683	1848	7948589599347821	untitled.exe	cef470030aa7836b
